@@ -1,0 +1,20 @@
+{
+    "title": "What Did They Say?",
+    "description": [
+        "A sales team records every customer call and keeps every email. The company wants to use AI to turn them into insights: a brief for each sales rep before the next follow-up, and a report of the week's themes for marketing.",
+        "Users: 200 sales reps, 1,000 calls (about 30 minutes each) and 3,000 emails per working day; a marketing team that meets each Monday",
+        "Requirements:",
+        " * Each rep gets a brief before the follow-up: what the customer wants, the objections, and the agreed next steps",
+        " * Most follow-ups happen the next working day, but some happen within the hour",
+        " * Marketing gets the main themes of the week, with counts: objections, requested features, and competitors named",
+        " * Every statement in a brief or report can be traced to the call or email it came from",
+        " * A person reviews each theme report, and any text that goes to a customer, before it goes out",
+        " * After three months, the company can tell whether the briefs help the reps",
+        "Additional Context:",
+        " * Transcripts of the calls already exist; speech to text is solved",
+        " * The budget for AI model calls is $2,000 per month",
+        " * Transcripts contain personal data of customers, and must stay in the company's cloud region",
+        " * Today a weekly batch job makes one report, and the reps say it arrives too late"
+    ],
+    "credit": "Alejandro Sanchez"
+}

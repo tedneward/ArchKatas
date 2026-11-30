@@ -1,0 +1,20 @@
+{
+    "title": "Press Zero for a Human",
+    "description": [
+        "A company that sells and repairs home appliances wants an AI agent to answer its support line. The agent talks with the caller, answers product questions, books or changes repair appointments, and hands the call to a person when needed.",
+        "Users: 3,000 calls per day, up to 400 in the busiest hour, about 5 minutes each; most callers speak English, and 20% speak Spanish",
+        "Requirements:",
+        " * The caller hears the start of each answer within about one second after they stop talking",
+        " * The caller can interrupt the agent at any time, and the agent must stop and listen",
+        " * During the call, the agent can find free slots, and book, move, or cancel an appointment through the scheduling API",
+        " * The caller can reach a person at any time, and that person gets a summary so the caller does not repeat the story",
+        " * The company can show that the agent handles the common calls correctly, before launch and after it",
+        " * The cost of one minute of a call is known, and compares well with a call that a person answers",
+        "Additional Context:",
+        " * The scheduling API answers in 300 milliseconds on average, but sometimes takes 3 seconds",
+        " * Calls arrive over the public phone network, on the existing support number",
+        " * The agent must never change an appointment without a clear yes from the customer who owns it",
+        " * A support person costs the company about $1 for each minute of a call"
+    ],
+    "credit": "Alejandro Sanchez"
+}

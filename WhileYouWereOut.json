@@ -1,0 +1,19 @@
+{
+    "title": "While You Were Out",
+    "description": [
+        "A software vendor sells AI assistants to property management firms. An assistant can already do a job when somebody starts it by hand. Now the firms want the assistants to start by themselves: \"when a repair request arrives in our shared mailbox, put the assistant on it.\" Design everything that happens before the assistant starts.",
+        "Users: 2,000 property management firms, each with 1 to 20 shared mailboxes; the busiest mailboxes receive 5,000 emails per day",
+        "Requirements:",
+        " * A firm connects its own mailbox (Gmail or Outlook), and the connection keeps working without attention",
+        " * A firm administrator decides which emails start which assistant",
+        " * Each matching email starts the assistant exactly once, even when the mail provider reports it twice, late, or not at all",
+        " * A firm can see why an email did or did not start an assistant",
+        " * The vendor finds out that a connection has stopped working before the firm does",
+        "Additional Context:",
+        " * Starting an assistant is a solved problem: a single call queues the job and returns its identifier",
+        " * Tenants, and strangers, write these emails; an email can contain text that tries to instruct the assistant",
+        " * Next year the same thing must work for chat messages, spreadsheet rows, and maintenance tickets",
+        " * Nobody watches these connections; they must run unattended for months"
+    ],
+    "credit": "Alejandro Sanchez"
+}
