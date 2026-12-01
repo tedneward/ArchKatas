@@ -1,0 +1,21 @@
+{
+    "title": "I'll Know It When I See It",
+    "description": [
+        "A website helps event planners find venues with fixed filters: city, capacity, price, style, and equipment. The filters work, but planners do not think in filters. They think: \"somewhere relaxed near the old town for about 80 engineers, with decent food, a stage, step-free access, and free on a Thursday in May.\" The company wants an AI agent that turns a request like this into a list of matching venues.",
+        "Users: 5,000 planning agencies and 20,000 searches per day, over 2 million venues worldwide; a planner changes a search three or four times before saving it",
+        "Requirements:",
+        " * The planner sees how the agent understood the request in less than 3 seconds, and the first results in less than 10 seconds",
+        " * The agent shows its understanding as filters that the planner can change; a change in the conversation or in the filters updates the other",
+        " * When a word is vague (\"relaxed\", \"decent food\"), the agent asks a question or states its assumption",
+        " * Each result shows why it matches, and the source and date of each fact",
+        " * A saved search runs again each week, and the planner sees only the new matches",
+        " * The company can tell whether the agent understood the requests correctly, before launch and after it",
+        " * The cost of one search in AI model calls is known",
+        "Additional Context:",
+        " * Several data sources already exist, and they update at different rates: availability each hour, prices each week, equipment whenever a venue remembers",
+        " * Accessibility data is incomplete, and each fact has a confidence score",
+        " * The same venue can have a different name or address in each source",
+        " * The existing filter search, and the searches saved in it, must continue to work unchanged"
+    ],
+    "credit": "Alejandro Sanchez"
+}
